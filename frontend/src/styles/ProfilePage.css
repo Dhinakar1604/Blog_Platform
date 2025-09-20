@@ -1,0 +1,275 @@
+
+.pp-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 70px);
+  padding: 2rem;
+  background-color: #f9fafb;
+  flex-direction: column;
+  gap: 2rem;
+  font-family: "Inter", sans-serif;
+}
+
+.pp-card {
+  background: #ffffff;
+  padding: 2rem 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+  align-items: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pp-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.08);
+}
+
+.pp-image-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+}
+.pp-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #4f46e5;  
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.pp-image {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #4f46e5;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pp-image:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.pp-upload-btn {
+  display: inline-block;
+  padding: 0.4rem 0.8rem;
+  background: #4f46e5;
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.pp-upload-btn:hover {
+  background: #3730a3;
+  transform: translateY(-1px);
+}
+
+.pp-info-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.pp-info {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.pp-field {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.95rem;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.pp-field label {
+  font-weight: 600;
+  color: #374151;
+  min-width: 120px;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.pp-field-display {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.pp-edit-group {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.pp-edit-group input,
+.pp-edit-group textarea {
+  padding: 0.4rem 0.7rem;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pp-edit-group input:focus,
+.pp-edit-group textarea:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 6px rgba(79, 70, 229, 0.25);
+}
+
+.pp-edit-group input {
+  width: 170px;
+}
+
+.pp-edit-group textarea {
+  width: 240px;
+  resize: none;
+  font-family: inherit;
+}
+
+.pp-btn-edit,
+.pp-btn-save,
+.pp-btn-cancel {
+  font-size: 0.75rem;
+  font-weight: 500;
+  border-radius: 5px;
+  padding: 0.25rem 0.7rem;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  transition: transform 0.1s ease, opacity 0.2s ease;
+  min-width: 58px;
+  height: 26px;
+}
+
+.pp-btn-edit:hover,
+.pp-btn-save:hover,
+.pp-btn-cancel:hover {
+  transform: translateY(-1px);
+  opacity: 0.9;
+}
+
+.pp-btn-edit {
+  background: #3b82f6;
+  color: white;
+}
+
+.pp-btn-save {
+  background: #16a34a;
+  color: white;
+}
+
+.pp-btn-cancel {
+  background: #dc2626;
+  color: white;
+}
+
+.pp-blog-count {
+  font-weight: 600;
+  color: #16a34a;
+}
+
+.pp-loading-text {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 1.2rem;
+  color: #4f46e5;
+  font-weight: 500;
+}
+
+.pp-navbar-right {
+  margin-left: auto;
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+.pp-btn-post {
+  background-color: #10b981;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.pp-btn-post:hover {
+  background-color: #059669;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+  .pp-card {
+    padding: 1.5rem;
+  }
+
+  .pp-field {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+
+  .pp-field label {
+    min-width: auto;
+  }
+
+  .pp-edit-group input {
+    width: 140px;
+  }
+
+  .pp-edit-group textarea {
+    width: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pp-card {
+    padding: 1.2rem;
+  }
+
+  .pp-image {
+    width: 110px;
+    height: 110px;
+  }
+
+  .pp-edit-group input {
+    width: 120px;
+  }
+
+  .pp-edit-group textarea {
+    width: 140px;
+  }
+
+  .pp-btn-edit,
+  .pp-btn-save,
+  .pp-btn-cancel {
+    font-size: 0.7rem;
+    padding: 0.2rem 0.6rem;
+    height: 24px;
+  }
+}
