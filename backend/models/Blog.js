@@ -61,6 +61,8 @@ blogSchema.virtual("commentCount").get(function () {
 
 blogSchema.virtual("viewCount").get(function () {
   return this.views;
+});
+
 blogSchema.pre(/^find/, function (next) {
   this.populate("author", "name email").populate("comments.user", "name email");
   next();
